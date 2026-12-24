@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-datadog
-  version: "3.11.1"
+  version: "3.11.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_datadog-${{ version }}.tar.gz
-  sha256: fa9198e5f9128106c24efd70f6002044fa38ad2bf302714fe4f69530feaa5ec4
+  sha256: 920075970f2874d9fe03410a56daf44b016ac9a48a3454a21d29d368d60f9da2
 
 build:
   noarch: python
